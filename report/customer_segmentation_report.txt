@@ -1,0 +1,48 @@
+CUSTOMER SEGMENTATION ANALYSIS REPORT
+==================================================
+
+FIGURES SAVED:
+1. scatter_matrix.png
+2. pca_visualization.png
+3. elbow_method.png
+4. 3d_clusters.png
+5. 2d_clusters_income_spending.png
+
+==================================================
+CLUSTER STATISTICS:
+         Age_Mean  Age_Std  Income_Mean  Income_Std  Spending_Mean  \
+Cluster                                                              
+0            55.3      8.6         47.6        13.4           41.7   
+1            32.9      3.9         86.1        16.3           81.5   
+2            25.8      5.4         26.1         8.6           74.8   
+3            26.7      7.1         54.3        16.2           40.9   
+4            44.4      8.2         89.8        16.8           18.5   
+
+         Spending_Std  Count  Percentage  
+Cluster                                   
+0                15.7     58        29.0  
+1                10.0     40        20.0  
+2                15.1     26        13.0  
+3                16.3     45        22.5  
+4                10.2     31        15.5  
+
+MODEL EVALUATION:
+Silhouette Score: 0.408
+Davies-Bouldin Index: 0.889
+
+BUSINESS RECOMMENDATIONS:
+
+Budget Shoppers:
+  Strategy: Value deals, discounts, budget brands
+
+Balanced Spenders:
+  Strategy: Family packages, mid-range products
+
+Young High-Spenders:
+  Strategy: Trendy items, social media marketing, experiences
+
+Conservative Affluent:
+  Strategy: Premium quality, loyalty programs, exclusive previews
+
+VIP Customers:
+  Strategy: Personal shopping, luxury brands, VIP events
