@@ -1,10 +1,10 @@
-# Retail Customer Intelligence System
+# Customer Intelligence System for Businesses
 
 ### Customer Segmentation and Marketing Strategy Optimization using K-Means Clustering
 
 ## Project Overview
 
-Retail businesses often struggle to understand customer behavior and allocate marketing resources efficiently. Applying the same marketing strategy to every customer can lead to poor engagement, reduced customer retention, and inefficient spending.
+Businesses often struggle to understand customer behavior and allocate marketing resources efficiently. Applying the same marketing strategy to every customer can lead to poor engagement, reduced customer retention, and inefficient spending.
 
 This project leverages **Machine Learning (K-Means Clustering)** to segment customers based on demographic and spending characteristics. The goal is to identify distinct customer groups and generate actionable business insights that enable personalized marketing strategies and data-driven decision-making.
 
